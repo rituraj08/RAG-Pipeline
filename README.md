@@ -1,15 +1,12 @@
-1. Setup the Qdrant accont
-2. Craete a cluster.
-3. Setup the project - empty epo
-4. Setup init
-5. Add .env amdd the key and host
-6. Add .gitignore
-7. npm install @qdrant/js-client-rest   
-8.  npm i -D @types/node - 
-9. Connect to Qdrant cloud
-10. Add node type in tsconfig
-11. Creating a collection which is named items
-12. Building points array out of  data.
-13. Upsert point to collection
-14. npm i dotenv and add import "dotenv/config" into indexing .ts
-15. Run the code
+## Basic RAG Project
+
+1. Create our Knowledge base (some.txt file)
+2. Document loading
+3. Chunking
+4. Create Embeddings
+5. Store the embeddings into our Vector DB
+6. Create Query
+7. Create Embeddings
+8. Retreive relevant chunks from vector DB
+9. Pass chunks and query to LLM
+10. Generate the final response to our query
